@@ -176,7 +176,7 @@ function Chat() {
     const q = v
     setMsgs((m) => [...m, { me: true, t: q }])
     setV('')
-    setTimeout(() => setMsgs((m) => [...m, { me: false, t: 'Thanks. A Babengo pet expert will reply on WhatsApp within a few minutes.' }]), 700)
+    setTimeout(() => setMsgs((m) => [...m, { me: false, t: 'Thanks. A Little Snouts pet expert will reply on WhatsApp within a few minutes.' }]), 700)
   }
   return (
     <motion.aside className="drawer" {...slide} aria-label="Live chat">

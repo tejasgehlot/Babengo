@@ -64,7 +64,7 @@ export function Art({ kind, tone }: { kind: Kind; tone: string }) {
   )
 }
 
-/** Hand-traced line version of the Babengo mark, used for the hero stroke animation. */
+/** Hand-traced line version of the Little Snouts mark, used for the hero stroke animation. */
 export function MarkDraw({ className = '' }: { className?: string }) {
   const p = {
     fill: 'none',
@@ -74,7 +74,7 @@ export function MarkDraw({ className = '' }: { className?: string }) {
     strokeLinejoin: 'round' as const,
   }
   return (
-    <svg viewBox="270 315 490 400" className={className} role="img" aria-label="Babengo cat and heart mark">
+    <svg viewBox="270 315 490 400" className={className} role="img" aria-label="Little Snouts cat and heart mark">
       <path className="draw d1" pathLength={1} d="M330 520 C298 440 288 392 322 352 C352 326 410 358 452 402" {...p} />
       <path className="draw d1" pathLength={1} d="M694 520 C724 440 738 392 708 352 C678 326 622 358 570 396" {...p} />
       <path className="draw d2" pathLength={1} d="M452 402 C386 442 324 512 326 592 C330 662 404 700 474 672 C506 658 526 638 548 612 C572 586 590 560 576 540 C560 524 530 530 512 550" {...p} />

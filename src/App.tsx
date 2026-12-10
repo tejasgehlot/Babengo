@@ -34,7 +34,7 @@ function Header() {
       <div className="announce">Free delivery over <b>₹999</b> · Autoship saves <b>10%</b> · Cash on delivery available</div>
       <header className={`header ${scrolled ? 'scrolled' : ''}`}>
         <div className="wrap">
-          <a className="brand" href="#top" aria-label="Babengo home"><img src="/logo.png" alt="" />Babengo</a>
+          <a className="brand" href="#top" aria-label="Little Snouts home"><img src="/logo.png" alt="" />Little Snouts</a>
           <nav className="nav" aria-label="Main">
             <a href="#shop">Shop</a><a href="#bundle">Bundles</a><a href="#services">Grooming and vet</a><a href="#rewards">Rewards</a><a href="#community">Community</a><a href="#guides">Guides</a>
           </nav>
@@ -270,7 +270,7 @@ function Community() {
   return (
     <section id="community">
       <div className="wrap">
-        <div className="sec-head reveal"><h2 className="display">Our pack.</h2><p>Photos from the Babengo family, shelter spotlights and local meet-ups.</p></div>
+        <div className="sec-head reveal"><h2 className="display">Our pack.</h2><p>Photos from the Little Snouts family, shelter spotlights and local meet-ups.</p></div>
         <div className="gallery reveal">
           {COMMUNITY.map((c, i) => (
             <div key={c.id} className="pet-tile" style={{ background: c.tone }}>
@@ -314,7 +314,7 @@ function Footer() {
       <div className="wrap">
         <div className="fgrid">
           <div>
-            <a className="brand" href="#top"><img src="/logo.png" alt="" />Babengo</a>
+            <a className="brand" href="#top"><img src="/logo.png" alt="" />Little Snouts</a>
             <p style={{ opacity: 0.7, marginTop: 14 }}>Curated for Cuddles &amp; Play.</p>
             <form className="news" onSubmit={(e) => { e.preventDefault(); if (email.current?.value.includes('@')) setOk(true) }}>
               <input ref={email} type="email" placeholder="Email for pet tips" aria-label="Email" />
@@ -323,10 +323,10 @@ function Footer() {
           </div>
           <div><h5>Shop</h5>{PETS.map((p) => <a key={p} href="#shop">{p}s</a>)}</div>
           <div><h5>Care</h5><a href="#services">Grooming</a><a href="#services">Vet check-in</a><a href="#guides">Guides</a></div>
-          <div><h5>Help</h5><ul><li>Delivery and returns</li><li>WhatsApp support</li><li>Contact us: +91 8999416004</li></ul></div>
+          <div><h5>Help</h5><ul><li>Delivery and returns</li><li>WhatsApp support</li><li>Contact us: +91 6350638518</li></ul></div>
         </div>
-        <p className="display big" aria-hidden="true">Babengo</p>
-        <div className="legal"><span>© 2026 Babengo. Made with love for pets.</span><span>Vadodara, Gujarat</span></div>
+        <p className="display big" aria-hidden="true">Little Snouts</p>
+        <div className="legal"><span>© 2026 Little Snouts. Made with love for pets.</span><span>Vadodara, Gujarat</span></div>
       </div>
     </footer>
   )
