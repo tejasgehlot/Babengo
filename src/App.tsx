@@ -323,7 +323,7 @@ function Footer() {
           </div>
           <div><h5>Shop</h5>{PETS.map((p) => <a key={p} href="#shop">{p}s</a>)}</div>
           <div><h5>Care</h5><a href="#services">Grooming</a><a href="#services">Vet check-in</a><a href="#guides">Guides</a></div>
-          <div><h5>Help</h5><ul><li>Delivery and returns</li><li>WhatsApp support</li><li>Contact us: +91 6350638518</li></ul></div>
+          <div><h5>Help</h5><ul><li>Delivery and returns</li><li>WhatsApp support</li><li>Contact us: +91 9772631848</li></ul></div>
         </div>
         <p className="display big" aria-hidden="true">Little Snouts</p>
         <div className="legal"><span>© 2026 Little Snouts. Made with love for pets.</span><span>Vadodara, Gujarat</span></div>

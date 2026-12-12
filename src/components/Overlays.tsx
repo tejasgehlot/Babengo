@@ -187,7 +187,7 @@ function Chat() {
           <input style={{ background: '#fff', color: 'var(--ink)', border: '1.5px solid var(--line)' }} value={v} onChange={(e) => setV(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && send()} placeholder="Type your question" aria-label="Message" />
           <button className="btn primary sm" onClick={send}>Send</button>
         </div>
-        <a className="btn ghost sm" href="https://wa.me/910000000000" target="_blank" rel="noreferrer">Continue on WhatsApp</a>
+        <a className="btn ghost sm" href="https://wa.me/919772631848" target="_blank" rel="noreferrer">Continue on WhatsApp</a>
       </div>
     </motion.aside>
   )
